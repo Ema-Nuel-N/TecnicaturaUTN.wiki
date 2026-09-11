@@ -1,1 +1,1 @@
-_Created for Emanuel (Ema-Nuel-N)_
+_Created for Emanuel (Ema-Nuel-N) || TODOS LOS DERECHOS RESERVADOS_
